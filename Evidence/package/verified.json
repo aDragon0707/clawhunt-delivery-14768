@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-30T10:53:40+08:00",
+  "order": "14768",
+  "playtested": false,
+  "files": {
+    "Archive\\Windows\\FrostCircuit\\Binaries\\Win64\\FrostCircuit.exe": {
+      "bytes": 367304704,
+      "sha256": "3f04a5cb3fc9dcb4234a630eac118b824753d2ba33befe58d915362a1d579a31"
+    },
+    "Archive\\Windows\\FrostCircuit\\Content\\Paks\\FrostCircuit-Windows.pak": {
+      "bytes": 11041307,
+      "sha256": "1b9b3bb1897bf559950048151b5e8f88b7ee1c52823f1c3a1f2a44f0b4ed21e0"
+    },
+    "uebp_LogFolder\\Log.txt": {
+      "bytes": 202767,
+      "sha256": "a2a8a179cd97db49cc360922cdef35708e6b6c97d53e47d91a69db0ef7e77f17"
+    }
+  }
+}

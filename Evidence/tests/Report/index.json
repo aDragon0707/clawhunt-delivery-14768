@@ -1,0 +1,44 @@
+{
+	"devices": [
+		{
+			"deviceName": "Zzw",
+			"instance": "08B762864FA5C98C27F2759306C0EC67",
+			"instanceName": "Zzw-42792",
+			"platform": "WindowsEditor",
+			"oSVersion": "Windows 11 (24H2) [10.0.26100.7462] ",
+			"model": "Default",
+			"gPU": "NVIDIA GeForce RTX 4060 Laptop GPU",
+			"cPUModel": "AMD Ryzen 7 7840H w/Radeon 780M Graphics",
+			"rAMInGB": 16,
+			"renderMode": "SM6",
+			"rHI": "",
+			"appInstanceLog": ""
+		}
+	],
+	"reportCreatedOn": "2026.12.30-02.48.50",
+	"succeeded": 1,
+	"succeededWithWarnings": 0,
+	"failed": 0,
+	"notRun": 0,
+	"inProcess": 0,
+	"totalDuration": 0.015439197421073914,
+	"comparisonExported": false,
+	"comparisonExportDirectory": "",
+	"tests": [
+		{
+			"testDisplayName": "RulesReplay",
+			"fullTestPath": "Arcade.FrostCircuit.RulesReplay",
+			"tags": [],
+			"state": "Success",
+			"deviceInstance": [
+				"08B762864FA5C98C27F2759306C0EC67"
+			],
+			"duration": 0.015439197421073914,
+			"dateTime": "2026.12.30-02.48.50",
+			"entries": [],
+			"warnings": 0,
+			"errors": 0,
+			"artifacts": []
+		}
+	]
+}

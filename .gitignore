@@ -1,0 +1,12 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.pdb
+*.sln
+*.log
+!Evidence/**/*.log
+.env
+.env.*
+LocalBuild/

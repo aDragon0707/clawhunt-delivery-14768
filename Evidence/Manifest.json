@@ -1,0 +1,454 @@
+{
+  "Reference/FrostCircuit/Config/DefaultEngine.ini": {
+    "sha256": "df96f2b2ebaa27fdd3414a52b13ad7fc1b39ec535c5d8bd21889d225b772d5eb",
+    "original_sha256": "df96f2b2ebaa27fdd3414a52b13ad7fc1b39ec535c5d8bd21889d225b772d5eb",
+    "bytes": 229,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Config/DefaultGame.ini": {
+    "sha256": "e65e15e5abaab07e0389beb2ce4b73ebc6adf75271234869679c8f7a93017d9c",
+    "original_sha256": "e65e15e5abaab07e0389beb2ce4b73ebc6adf75271234869679c8f7a93017d9c",
+    "bytes": 165,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Config/DefaultInput.ini": {
+    "sha256": "61e3fb622f7ba0121c8036ac599acc7122bb3987a97b02b25ad13c56d5ce8e3a",
+    "original_sha256": "61e3fb622f7ba0121c8036ac599acc7122bb3987a97b02b25ad13c56d5ce8e3a",
+    "bytes": 9574,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Content/README.md": {
+    "sha256": "71016e61ef2744dbe8dd52f66975f60652681995c1cee535ecbbb70b7930a517",
+    "original_sha256": "71016e61ef2744dbe8dd52f66975f60652681995c1cee535ecbbb70b7930a517",
+    "bytes": 71,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit.Target.cs": {
+    "sha256": "e6137f28b3bfe22eeba81b85e5ab958cc6458bf5fb0a4f8b600958644aa6fd38",
+    "original_sha256": "e6137f28b3bfe22eeba81b85e5ab958cc6458bf5fb0a4f8b600958644aa6fd38",
+    "bytes": 327,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuitEditor.Target.cs": {
+    "sha256": "c0f83958fe9a87d653026b1a3164d14af89a481d7299fd65b3b54e2b1631bb95",
+    "original_sha256": "c0f83958fe9a87d653026b1a3164d14af89a481d7299fd65b3b54e2b1631bb95",
+    "bytes": 341,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit/FrostCircuit.Build.cs": {
+    "sha256": "bcd9286ca612b827c40fa7f3f29bdcbf0289982e171726b6fa4f8d8a418fe569",
+    "original_sha256": "bcd9286ca612b827c40fa7f3f29bdcbf0289982e171726b6fa4f8d8a418fe569",
+    "bytes": 293,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit/FrostCircuit.cpp": {
+    "sha256": "0b51e6a30c5e49859a10e8ff96f77e6f5caf3af80a33e399394a5e4ba66acee8",
+    "original_sha256": "0b51e6a30c5e49859a10e8ff96f77e6f5caf3af80a33e399394a5e4ba66acee8",
+    "bytes": 2242,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit/FrostCircuit.h": {
+    "sha256": "11a1aecdc92ca3df0100918155ab0a71130a7737fa3f9d81638b52b903d16aa5",
+    "original_sha256": "11a1aecdc92ca3df0100918155ab0a71130a7737fa3f9d81638b52b903d16aa5",
+    "bytes": 611,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit/FrostCircuitRulesReplay.cpp": {
+    "sha256": "218bb6af56d4f4cde77106b5c9a32666cd47be9609a05943e980744e6a22beec",
+    "original_sha256": "218bb6af56d4f4cde77106b5c9a32666cd47be9609a05943e980744e6a22beec",
+    "bytes": 2458,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit/Game.h": {
+    "sha256": "54aa0fb3deb42c8d67c8f9ed192760eac44f2b8137dec35b7806b42d0bfe7450",
+    "original_sha256": "54aa0fb3deb42c8d67c8f9ed192760eac44f2b8137dec35b7806b42d0bfe7450",
+    "bytes": 2771,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit/Look.inl": {
+    "sha256": "d3f36229dac75b88053ceee38ef7b0b780e8880716be85a585cd140dfdaa8b42",
+    "original_sha256": "d3f36229dac75b88053ceee38ef7b0b780e8880716be85a585cd140dfdaa8b42",
+    "bytes": 7274,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit/Stage.h": {
+    "sha256": "ff0d82b1bea843e3b3ace50b77ecaee9e0e4f20466c899675cfee1d4cb24b077",
+    "original_sha256": "ff0d82b1bea843e3b3ace50b77ecaee9e0e4f20466c899675cfee1d4cb24b077",
+    "bytes": 3105,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/Source/FrostCircuit/Visual.h": {
+    "sha256": "db7ee7312bb62d09a046f158552a17dd4883188913b2ef6deffdede1cc414a65",
+    "original_sha256": "db7ee7312bb62d09a046f158552a17dd4883188913b2ef6deffdede1cc414a65",
+    "bytes": 2049,
+    "redacted_copy": false
+  },
+  "Reference/FrostCircuit/FrostCircuit.uproject": {
+    "sha256": "173fe833c6c8c2d0864c0efdb92221e54e29a56c8f53be4f2876e054e2c032a4",
+    "original_sha256": "173fe833c6c8c2d0864c0efdb92221e54e29a56c8f53be4f2876e054e2c032a4",
+    "bytes": 205,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Config/DefaultEngine.ini": {
+    "sha256": "a964e0cda1dab9d4a79b0c5a9c78820bbcc2a70c07497a0f308b6494236effbc",
+    "original_sha256": "a964e0cda1dab9d4a79b0c5a9c78820bbcc2a70c07497a0f308b6494236effbc",
+    "bytes": 243,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Config/DefaultGame.ini": {
+    "sha256": "ccbb1318dade4780a110c4f121c47716f378ec7930d8a8512f7c1e5b029fda48",
+    "original_sha256": "ccbb1318dade4780a110c4f121c47716f378ec7930d8a8512f7c1e5b029fda48",
+    "bytes": 172,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Content/README.md": {
+    "sha256": "71016e61ef2744dbe8dd52f66975f60652681995c1cee535ecbbb70b7930a517",
+    "original_sha256": "71016e61ef2744dbe8dd52f66975f60652681995c1cee535ecbbb70b7930a517",
+    "bytes": 71,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Source/FrostCircuitStarter.Target.cs": {
+    "sha256": "42b166718f08079673b15399c9e1b35a99a7d92befbe4ed9a73d71c1bb6d3577",
+    "original_sha256": "42b166718f08079673b15399c9e1b35a99a7d92befbe4ed9a73d71c1bb6d3577",
+    "bytes": 348,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Source/FrostCircuitStarterEditor.Target.cs": {
+    "sha256": "52a915276e0e71d7315b1c96e7f3f22d2a70aeba5c401a6466873354522b967f",
+    "original_sha256": "52a915276e0e71d7315b1c96e7f3f22d2a70aeba5c401a6466873354522b967f",
+    "bytes": 362,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Source/FrostCircuitStarter/FrostCircuitStarter.Build.cs": {
+    "sha256": "e547cda5fc3a1d7ab941cf3e8d6e861a2a285238f3ced923fbe97b09efa9f1da",
+    "original_sha256": "e547cda5fc3a1d7ab941cf3e8d6e861a2a285238f3ced923fbe97b09efa9f1da",
+    "bytes": 307,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Source/FrostCircuitStarter/FrostCircuitStarter.cpp": {
+    "sha256": "cf77aeedac888278748e5e747e86c9f108b7193f7db303a80fb1108e73d3d824",
+    "original_sha256": "cf77aeedac888278748e5e747e86c9f108b7193f7db303a80fb1108e73d3d824",
+    "bytes": 2312,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Source/FrostCircuitStarter/FrostCircuitStarter.h": {
+    "sha256": "c8d896c8ad24bcd4197f9d914a82313aaae74c76bb3e59147d5d2f805d2dfbb8",
+    "original_sha256": "c8d896c8ad24bcd4197f9d914a82313aaae74c76bb3e59147d5d2f805d2dfbb8",
+    "bytes": 660,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Source/FrostCircuitStarter/Game.h": {
+    "sha256": "1c23ad3d4a285f597c4a904950054be005e7558f7560aa276ccd7906e9af56f0",
+    "original_sha256": "1c23ad3d4a285f597c4a904950054be005e7558f7560aa276ccd7906e9af56f0",
+    "bytes": 812,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/Source/FrostCircuitStarter/Stage.h": {
+    "sha256": "ff0d82b1bea843e3b3ace50b77ecaee9e0e4f20466c899675cfee1d4cb24b077",
+    "original_sha256": "ff0d82b1bea843e3b3ace50b77ecaee9e0e4f20466c899675cfee1d4cb24b077",
+    "bytes": 3105,
+    "redacted_copy": false
+  },
+  "Starter/FrostCircuitStarter/FrostCircuitStarter.uproject": {
+    "sha256": "b0b9d9563429bbb6913df546001b2969f1aa9db19aa619734aa0e368cf5c3505",
+    "original_sha256": "b0b9d9563429bbb6913df546001b2969f1aa9db19aa619734aa0e368cf5c3505",
+    "bytes": 212,
+    "redacted_copy": false
+  },
+  "Verify/Arcade.cpp": {
+    "sha256": "c44bc55b42636ce9e7d03d7d8be01a4bcaf7215f8a02d9c89765299b5f748aac",
+    "original_sha256": "eae9981c1391a9c72b9cfb6b7f50527300ce816c284e77a5aba451d7c86209e7",
+    "bytes": 5018,
+    "redacted_copy": true
+  },
+  "Verify/check.cpp": {
+    "sha256": "79459b1698a909996a888771615268a6dfcbb5d0d20c52c9fd39c3a891a8eceb",
+    "original_sha256": "e3414fae8e9744d0ecea019d5ec5c3a92b5ce954377bfa473a091e8b907ed7de",
+    "bytes": 2000,
+    "redacted_copy": true
+  },
+  "Verify/Engine.ps1": {
+    "sha256": "41071152eb035232282f40ad7474adab8d5d04ee066a3dd3aeb2edc0218e20a7",
+    "original_sha256": "a10fdc16cd3d30d21517b011bf47d5f89ac942b922066ba515da9a205ddf7b7d",
+    "bytes": 904,
+    "redacted_copy": true
+  },
+  "Verify/run.ps1": {
+    "sha256": "5c5070225f532a920d19e99d8f740495d5c497311d54fadb5fd1d61e665daf25",
+    "original_sha256": "a6d9f61c628e429fb12e401e377117452c7634336922cf217694e2d8a810e49d",
+    "bytes": 1006,
+    "redacted_copy": true
+  },
+  "Original.md": {
+    "sha256": "06c694e5f772d4efe83b1af9b6bd5f6fa2f9bdc66c17b379ac80efcf07428a67",
+    "original_sha256": "3aa284c911962c71b72d65945947e67ea55f3075cff35ab236fae2247a1dd54f",
+    "bytes": 1731,
+    "redacted_copy": true
+  },
+  "Rights.md": {
+    "sha256": "c2fbfb2ddd812034bd8ab69dfdcaa8e6d910ae89f20e4c94f80b4ae12ca0655f",
+    "original_sha256": "b16a312605e872abacd76b2197fab1d9b9fbbaeb71af63c5907ad6858b1c3793",
+    "bytes": 769,
+    "redacted_copy": true
+  },
+  "Evidence/NativeIndex.json": {
+    "sha256": "3c5e7ef9fc0277732e16ce1a9a39b4e30d0e0a2294a7525b2699d234ca239d90",
+    "original_sha256": "af2f4a2b3e36dbea179661d1efcb8ad2cdbf9d202db33aa9e8cae8f6203a78fc",
+    "bytes": 3110,
+    "redacted_copy": true
+  },
+  "Evidence/Frames/001-title.png": {
+    "sha256": "793290fcddb53d7b111f90983c340ea924f2155612a95dd5fe911dbedb877ece",
+    "original_sha256": "793290fcddb53d7b111f90983c340ea924f2155612a95dd5fe911dbedb877ece",
+    "bytes": 227861,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/002-accelerate.png": {
+    "sha256": "21efea3952c696a9ac2a4884b5b72c2e762076f95c31e5131a354e98f0f54b95",
+    "original_sha256": "21efea3952c696a9ac2a4884b5b72c2e762076f95c31e5131a354e98f0f54b95",
+    "bytes": 214271,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/003-drift.png": {
+    "sha256": "3f7b9769c85a27579ae96db53bbf7aaea610d4e9b24f3ee29b6b04fd9d39163e",
+    "original_sha256": "3f7b9769c85a27579ae96db53bbf7aaea610d4e9b24f3ee29b6b04fd9d39163e",
+    "bytes": 214734,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/004-rail.png": {
+    "sha256": "ae528f9d46ec420f082351b954c94eafc13ffceb62d62dfd68de48c62ab834f3",
+    "original_sha256": "ae528f9d46ec420f082351b954c94eafc13ffceb62d62dfd68de48c62ab834f3",
+    "bytes": 212815,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/005-brake.png": {
+    "sha256": "0d8fd5a48cad75beb285c95795aa77537d152a069e3a26223c169fa7d10f1122",
+    "original_sha256": "0d8fd5a48cad75beb285c95795aa77537d152a069e3a26223c169fa7d10f1122",
+    "bytes": 210945,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/006-paused.png": {
+    "sha256": "6e9e428c0f3676ef96f8bf5149c63c51ce6ea8968f2ab69c501f821d2b848bd6",
+    "original_sha256": "6e9e428c0f3676ef96f8bf5149c63c51ce6ea8968f2ab69c501f821d2b848bd6",
+    "bytes": 226059,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/007-loss-miss.png": {
+    "sha256": "7c6a3a27bb96953d045af2c0678143c1ebac6716cf675a05a2db5395ed7b57a5",
+    "original_sha256": "7c6a3a27bb96953d045af2c0678143c1ebac6716cf675a05a2db5395ed7b57a5",
+    "bytes": 215598,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/008-loss-waiting.png": {
+    "sha256": "5e97e34572498966acf7124205fcc660a6ee0faebac61a5f5bcbd3da8ff984ea",
+    "original_sha256": "5e97e34572498966acf7124205fcc660a6ee0faebac61a5f5bcbd3da8ff984ea",
+    "bytes": 212283,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/009-loss-result.png": {
+    "sha256": "18abbeeca60678d1730b174630fac1353ef87cd37d4deaf482737d43d87ec3d5",
+    "original_sha256": "18abbeeca60678d1730b174630fac1353ef87cd37d4deaf482737d43d87ec3d5",
+    "bytes": 226510,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/010-win-ice.png": {
+    "sha256": "9f208fd663a0301abf58762cb6d34835e1ca7d4499b5e345230adebcb3fe09bf",
+    "original_sha256": "9f208fd663a0301abf58762cb6d34835e1ca7d4499b5e345230adebcb3fe09bf",
+    "bytes": 215477,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/011-win-corner.png": {
+    "sha256": "53f6dded7dd1211e1568a3bc3ce131afdbd62718014856dd6f53905bdbbe1008",
+    "original_sha256": "53f6dded7dd1211e1568a3bc3ce131afdbd62718014856dd6f53905bdbbe1008",
+    "bytes": 214746,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/012-win-chase.png": {
+    "sha256": "fbd1ca049e7f39162d6e81ce5121617518e526c321d728bdbc2aff7724b43356",
+    "original_sha256": "fbd1ca049e7f39162d6e81ce5121617518e526c321d728bdbc2aff7724b43356",
+    "bytes": 214169,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/013-win-lap2.png": {
+    "sha256": "da02215945f56a0fb91530db67fef785c7e54c9f87d522259cc9d2d12f8c76bc",
+    "original_sha256": "da02215945f56a0fb91530db67fef785c7e54c9f87d522259cc9d2d12f8c76bc",
+    "bytes": 212035,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/014-win-energy.png": {
+    "sha256": "3ff2f9f5f5d3bcb046516e35dca221db7d7e92e89ba318a6e4e2138ca7b7df6c",
+    "original_sha256": "3ff2f9f5f5d3bcb046516e35dca221db7d7e92e89ba318a6e4e2138ca7b7df6c",
+    "bytes": 215048,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/015-win-lap3.png": {
+    "sha256": "61db748eaf7994e0db7711344dfc4f083f308ba2ca3419061aaf697ad89594a8",
+    "original_sha256": "61db748eaf7994e0db7711344dfc4f083f308ba2ca3419061aaf697ad89594a8",
+    "bytes": 213779,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/016-win-finishApproach.png": {
+    "sha256": "6ac7a42494186206100366aff719979030b69ea868bf81616a420e0a941ad2a2",
+    "original_sha256": "6ac7a42494186206100366aff719979030b69ea868bf81616a420e0a941ad2a2",
+    "bytes": 213860,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/017-win-result.png": {
+    "sha256": "5b3023e750fd889fe94c5b3f129ae667efef9c400cb3e64a32ae84c48afcbaba",
+    "original_sha256": "5b3023e750fd889fe94c5b3f129ae667efef9c400cb3e64a32ae84c48afcbaba",
+    "bytes": 234403,
+    "redacted_copy": false
+  },
+  "Evidence/Frames/018-restarted.png": {
+    "sha256": "adbeabd25133dbcac6732a53cc88047e9e7e9b1efc93b3a5e72b2c717c99571d",
+    "original_sha256": "adbeabd25133dbcac6732a53cc88047e9e7e9b1efc93b3a5e72b2c717c99571d",
+    "bytes": 213157,
+    "redacted_copy": false
+  },
+  "Evidence/Play/capture.json": {
+    "sha256": "83562513a2af6c4a4058a706519f7e8bf3d7f981f99bb0340271f2d6c95300ed",
+    "original_sha256": "0ca0421f346357f0f58b068edb9fe2cc3e65ca5b5a20d5284b517284b1955c7d",
+    "bytes": 7092,
+    "redacted_copy": true
+  },
+  "Evidence/Play/exit.json": {
+    "sha256": "7c59183ce4ae0233ac8f74f1b6346d310abac04279dd2f03c29294b664ff03e0",
+    "original_sha256": "822b73f86451c85115c33d083065cca1919654bd471a153d0a945a49cece1e39",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/Play/plan.json": {
+    "sha256": "2e736613bd29bb7ea32a8d71e582609f23cf8d51ea77c95266ba58a4f11c482d",
+    "original_sha256": "9c1e7ef23eb563535ba6ce082601f67995c22b0f548c77a8f60b21ae021c9021",
+    "bytes": 1835,
+    "redacted_copy": true
+  },
+  "Evidence/Play/Player.log": {
+    "sha256": "1cce5152d3500f4e55873867c8df611d74b9fe778fb91d4b477da81ed5de7682",
+    "original_sha256": "29ffde88970a83635b68b76e8cd3934895a5e89fa7713946249279c6199b6106",
+    "bytes": 99168,
+    "redacted_copy": true
+  },
+  "Evidence/sdk/verified.json": {
+    "sha256": "d233cc9dd7a7e1d56112fa85166d4e8647eb3dd04679d3233a283684e473aa25",
+    "original_sha256": "6978c6cf3ed426535137e4ac18549c1a4a93ff15154e16b63de2bbf71d21c60d",
+    "bytes": 171,
+    "redacted_copy": true
+  },
+  "Evidence/sdk/exit.json": {
+    "sha256": "7ae19f8d0790d650afdff6c81f3514639b47db695105d6d5c7e5d67be86e9e6f",
+    "original_sha256": "92a235e0f3873629b8c781bbf9a469b0e620c6663bbc1ec95e23e407aefaa3ee",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/sdk/stage.log": {
+    "sha256": "eb75483eed911bba9ba3ae7707a20040dcad5a3cf84402f929ad4f092ccef3f5",
+    "original_sha256": "c18ed2b3d9e49a747cc272d5eb352732d662100830fb6509f47c75b44a5da1be",
+    "bytes": 3235,
+    "redacted_copy": true
+  },
+  "Evidence/starter/verified.json": {
+    "sha256": "a61a11ac295ec411da7e479e73fe27b777c11e7df73e3cb0f1b03b96aacb75c5",
+    "original_sha256": "685f36696c4b69ca89429575b05025073c32a1c31f422a3ffbcec4b0d0a4e3d0",
+    "bytes": 175,
+    "redacted_copy": true
+  },
+  "Evidence/starter/exit.json": {
+    "sha256": "08eac198bcd510015f3ce8d681fc089e13ff8a7c401246d3d920fa1692f51c0e",
+    "original_sha256": "284f5114ff28ec6167b2dee27480ba6bd4b920e95661004f6568cac9d66bfd79",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/starter/stage.log": {
+    "sha256": "63b5cc12afe3ea78be6c26b197a79837274327a8541e484658694ed900a24e7a",
+    "original_sha256": "8884981c488bbc694495c4ced532a59b6d523bfa0b02237c1a3eadc7134ebe1f",
+    "bytes": 11907,
+    "redacted_copy": true
+  },
+  "Evidence/reference/verified.json": {
+    "sha256": "16ed5fa2162d06da0d0d0cdae1f429d91b90b2c625f1e9f9c7b72017a21a870c",
+    "original_sha256": "4a11e754bd6b6c65fb9d6ebbc5a992809adf56e6e1ba4a20ae5a94f9da19131b",
+    "bytes": 177,
+    "redacted_copy": true
+  },
+  "Evidence/reference/exit.json": {
+    "sha256": "c0f2a66bdee4a98c67f3fb28509448ce76bc0c7a2799a5cb37e031203bd1aae9",
+    "original_sha256": "68376887d68949c01ef43caf23c6e4981bc2f9d05a67d51226ad03b1c487ab9a",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/reference/stage.log": {
+    "sha256": "d0cbc2b19e4e074195f38e48dfbe5f01dfc6f9720eea3527cad471a2dac129ff",
+    "original_sha256": "8af8b9e8bc767e4e88737ba287603f691961fd74ec7dbe3a653b7022aa294485",
+    "bytes": 11775,
+    "redacted_copy": true
+  },
+  "Evidence/tests/verified.json": {
+    "sha256": "f52a225911faa2fd361f9e66d39e241e0330265f4f9e69cab78d2c83aeda39df",
+    "original_sha256": "c5718ddc30599136e8ac9a5beb02949d7850d1065ff7d887eb8fa11777249703",
+    "bytes": 173,
+    "redacted_copy": true
+  },
+  "Evidence/tests/exit.json": {
+    "sha256": "d2ce00a3326a9db3fabecd5eef30e95cee0354cd8d792e1d8ee2df6085c7c6d0",
+    "original_sha256": "9f9f280bde0c68421e152006af70aa35a7099a8b7fcdcc8f22b9e03f7f161641",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/tests/stage.log": {
+    "sha256": "266601580bac11d0c27e6b8caffa84e2046a31eb54668f1c4ded8d6efaff767a",
+    "original_sha256": "b2434c493eca45a1bf63e126249ee8f9b895e4f580bd3ff36fa9cd12f6d594d0",
+    "bytes": 254283,
+    "redacted_copy": true
+  },
+  "Evidence/tests/Report/index.json": {
+    "sha256": "85340aefd64dc92df3aff2c90b12ee6b4ed91603b5f6790f4698f333cc2320c7",
+    "original_sha256": "97e725f021f6cb7d0b0a48a3ef82924eefe295593aff68157e312163fc714bd6",
+    "bytes": 1124,
+    "redacted_copy": true
+  },
+  "Evidence/package/verified.json": {
+    "sha256": "3f6d45a4153aa7a3acc196fd35632b33daebee314b55ab827f62228a864df66e",
+    "original_sha256": "6a1580a8d0e35bfc1a6898a5e99ab0d57d073461be862bce0d82f5d3b27586bb",
+    "bytes": 670,
+    "redacted_copy": true
+  },
+  "Evidence/package/exit.json": {
+    "sha256": "c688853d2bce1c5854c49db99ba2b3f85b1b89662b9d2b4ca7ddbd0dff19cf6d",
+    "original_sha256": "cfb258880379fab1d5573fe8e6acd036349418ad3e873892cd79bc06005a1b54",
+    "bytes": 62,
+    "redacted_copy": true
+  },
+  "Evidence/package/uebp_LogFolder/Log.txt": {
+    "sha256": "c18ab75e4e9f064af8d1e1357cff0baf3651ac3691b4fb4279c03d5e973802a9",
+    "original_sha256": "a2a8a179cd97db49cc360922cdef35708e6b6c97d53e47d91a69db0ef7e77f17",
+    "bytes": 166671,
+    "redacted_copy": true
+  },
+  "Historical/README-original.md": {
+    "sha256": "39bbced4df00e779f8746f63dcfeb73c8c0a624b055374fd0111251f03cc1eec",
+    "original_sha256": "3a14ed4f793f8e809c75e1306afa93ea7f7731cbb2de88f3edaaf3589c7a5190",
+    "bytes": 2186,
+    "redacted_copy": true
+  },
+  "README.md": {
+    "sha256": "8710746db8d2fb3108fd292f5e9ff7793afd5b2a85b842f64cb31fdd8c70a40d",
+    "bytes": 764,
+    "authored_for_release": true
+  },
+  "DELIVERY.md": {
+    "sha256": "1d6948cf04ca8644d419a9083f23f1bc78c8e45521f5db5586c233caa0eaf833",
+    "bytes": 2396,
+    "authored_for_release": true
+  },
+  "Verify/RebuildNative.ps1": {
+    "sha256": "02529a2e3e8f243258d6ac0d26ae608d429d5d7253b20ca02f7fe6df54fcc974",
+    "bytes": 1809,
+    "authored_for_release": true
+  },
+  ".gitignore": {
+    "sha256": "c46d2c2304d4e0f7bc73b2a5ba427b48bb86f8a7d0e21dc0c19d5f9ca051fe5d",
+    "bytes": 127,
+    "authored_for_release": true
+  }
+}

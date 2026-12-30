@@ -1,0 +1,172 @@
+Log started at 12/30/2026 10:44:39 (2026-12-30T02:44:39Z)
+Resolved project argument <WORKSPACE>\14768\Starter\FrostCircuitStarter\FrostCircuitStarter.uproject to <WORKSPACE>\14768\Starter\FrostCircuitStarter\FrostCircuitStarter.uproject
+No config file at C:\ProgramData\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+No config file at <LOCAL-PATH>
+No config file at <LOCAL-PATH>
+Configuration will be read from:
+  <LOCAL-PATH>
+No project scope config file at <WORKSPACE>\14768\Starter\FrostCircuitStarter\Saved\UnrealBuildTool\BuildConfiguration.xml. Creating default.
+Reading configuration file from: <LOCAL-PATH>
+Reading configuration file from: <WORKSPACE>\14768\Starter\FrostCircuitStarter\Saved\UnrealBuildTool\BuildConfiguration.xml
+Reading configuration file from: <LOCAL-PATH>
+Log file: <WORKSPACE>\outputs\14768\starter-20261230-104439-036000\stage.log
+
+Setting temp directory to '<WORKSPACE>\tmp\tmp\UnrealBuildTool\e05002d3'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at <LOCAL-PATH>
+Executing up to 1 actions based on MaxProcessorCount override
+Found Windows 10 SDK root at <LOCAL-PATH>
+Found Windows 10 SDK version 10.0.22621.0 at <LOCAL-PATH>
+Found Universal CRT version 10.0.22621.0 at <LOCAL-PATH>
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.22621.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.26100.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+    Registering build platform: UnrealBuildTool.WasmPlatformFactory
+Command line: <LOCAL-PATH><WORKSPACE>\14768\Starter\FrostCircuitStarter\FrostCircuitStarter.uproject -NoHotReloadFromIDE -NoEngineChanges -Log=<WORKSPACE>\outputs\14768\starter-20261230-104439-036000\stage.log -MaxParallelActions=1 -NoPCH -UBARootDir=<WORKSPACE>\tmp\UBA -UBAStoreCapacityGb=2 -NoUBA -NoXGE -NoFASTBuild -NoSNDBS
+UbaSessionServer - Disable remote execution (remote sessions will finish current processes)
+Creating makefile for FrostCircuitStarterEditor (no existing makefile)
+Skipping <LOCAL-PATH>
+Skipping <LOCAL-PATH>
+Compiling <WORKSPACE>\14768\Starter\FrostCircuitStarter\Intermediate\Build\BuildRules\FrostCircuitStarterModuleRules.dll: Assembly does not exist
+Compiler: <LOCAL-PATH>
+Linker: <LOCAL-PATH>
+Library Manager: <LOCAL-PATH>
+Resource Compiler: <LOCAL-PATH>
+Resource Converter: <LOCAL-PATH>
+Using EngineIncludeOrderVersion.Unreal5_9 for target FrostCircuitStarterEditor.Target.cs
+Building UnrealEditor - FrostCircuitStarterEditor - Win64 - Development
+Warning: Plugin 'Fab' does not list plugin 'ToolsetRegistry' as a dependency, but module 'FabToolset' depends on module 'ToolsetRegistry'.
+VerseVMBytecodeGenerator.Generate, generating CPP headers in: '<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+	Writing out generated header file. Changed:False Path:'<LOCAL-PATH>
+Found 5 shared PCH headers (listed in order of preference):
+	UnrealEd
+	Engine
+	Slate
+	CoreUObject
+	Core
+Parsing headers for FrostCircuitStarterEditor
+  Running Internal UnrealHeaderTool <WORKSPACE>\14768\Starter\FrostCircuitStarter\FrostCircuitStarter.uproject <WORKSPACE>\14768\Starter\FrostCircuitStarter\Intermediate\Build\Win64\FrostCircuitStarterEditor\FrostCircuitStarterEditor.uhtmanifest -WarningsAsErrors -installed
+UHT compiled-in object format Default
+Step - Parse Headers
+Reading engine version from file: <LOCAL-PATH>
+Got engine version 5.9.0
+Step - Populate symbol table
+Step - Exports
+       Exporter Stats skipped
+       Exporter Json skipped
+       Running exporter CodeGen
+       Running exporter ClassManifest
+UHT processed FrostCircuitStarterEditor in 14.6661594 seconds (5 generated files written)
+Building FrostCircuitStarterEditor...
+===== Toolchain Information =====
+Using ISPC compiler (<LOCAL-PATH>
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2) 
+Using Visual Studio 14.50.35741 toolchain (<LOCAL-PATH>
+===== End Toolchain Information =====
+Using Unreal Build Accelerator local executor to run 7 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 15.22 GB physical, 24.75 GB/48.04 GB committed
+  UBA Storage capacity 2 GB
+  UBA RootDir <WORKSPACE>\tmp\UBA
+Cache bucket 2611342960 used. Action: Compile [x64] FrostCircuitStarter.cpp ()
+Cache bucket 416513229 used. Action: Compile [x64] Module.FrostCircuitStarter.gen.cpp ()
+All processes queued
+[1/7] Compile [x64] FrostCircuitStarter.cpp [NoUba]
+[2/7] Compile [x64] Module.FrostCircuitStarter.gen.cpp [NoUba]
+[3/7] Compile [x64] PerModuleInline.gen.cpp [NoUba]
+[4/7] Link [x64] UnrealEditor-FrostCircuitStarter.lib [NoUba]
+[5/7] Compile Resource [x64] Default.rc2 [NoUba]
+[6/7] Link [x64] UnrealEditor-FrostCircuitStarter.dll [NoUba]
+[7/7] WriteMetadata FrostCircuitStarterEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 43.45 seconds
+Output binary: <LOCAL-PATH>
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Result: Succeeded
+
+Timeline:
+[  0.831] +86.320 UnrealBuildTool
+   0.831          [  0.838]  +0.849 Main
+   0.831             0.838          [  0.882]  +0.382 XmlConfig.ReadConfigFiles()
+   0.831             0.838          [  1.284]  +0.003 FileMetadataPrefetch.QueueEngineDirectory()
+   0.831             0.838          [  1.316]  +0.114 AddTelemetry
+   0.831             0.838          [  1.444]  +0.000 SingleInstanceMutex.Acquire()
+   0.831             0.838          [  1.445]  +0.242 RegisterPlatforms
+   0.831             0.838             1.445          [  1.445]  +0.242 UEBuildPlatform.RegisterPlatforms()
+   0.831          [  1.717]  +0.057 TargetDescriptor.ParseCommandLine()
+   0.831          [  1.862]  +8.087 RulesCompiler.CreateTargetRulesAssembly()
+   0.831             1.862          [  2.396]  +0.559 EngineRulesPlugins
+   0.831             1.862          [  2.971]  +0.967 EngineRulesFetchDirs
+   0.831             1.862          [  3.939]  +0.004 Finding engine modules
+   0.831             1.862          [  3.943]  +0.001 Finding engine modules
+   0.831             1.862          [  3.945]  +0.000 Finding engine modules
+   0.831             1.862          [  3.945]  +0.000 Finding engine modules
+   0.831             1.862          [  3.945]  +0.000 Finding engine modules
+   0.831             1.862          [  3.945]  +0.000 Finding engine modules
+   0.831             1.862          [  3.946]  +0.014 Finding plugin modules
+   0.831             1.862          [  3.960]  +0.039 EngineRulesAssembly
+   0.831             1.862          [  4.000]  +0.009 ProgramRulesAssembly
+   0.831             1.862             4.000          [  4.000]  +0.000 Finding program modules
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program targets
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program modules
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program targets
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program modules
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program targets
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program modules
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program targets
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program modules
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program targets
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program modules
+   0.831             1.862             4.000          [  4.001]  +0.000 Finding program targets
+   0.831             1.862          [  4.009]  +5.939 ProjectRulesAssembly
+   0.831             1.862             4.009          [  4.014]  +5.926 Compiling rules assembly (FrostCircuitStarterModuleRules.dll)
+   0.831          [  2.360]  +0.000 Checking dependent timestamps
+   0.831          [  9.949]  +0.468 RulesAssembly.CreateTargetRules()
+   0.831          [ 10.601]  +0.008 CppDependencyCache
+   0.831          [ 10.612]  +0.001 CppDependencyCache
+   0.831          [ 10.635] +20.274 FrostCircuitStarterEditor Win64 Development
+   0.831            10.635          [ 11.815]  +0.026 UEBuildTarget.PreBuildSetup().ValidatePlugins
+   0.831            10.635          [ 11.842]  +0.138 UEBuildTarget.PreBuildSetup().ValidateModules
+   0.831            10.635          [ 12.570] +14.652 UHTExecution.SetupUObjectModules()
+   0.831            10.635          [ 28.184]  +0.362 UHTManifest
+   0.831            10.635          [ 28.497]  +0.510 UEBuildBinary.Build()
+   0.831            10.635          [ 28.547] +14.677 Executing UnrealHeaderTool
+   0.831            10.635          [ 29.007]  +0.001 CacheInlineGenCppData
+   0.831            10.635          [ 30.795]  +0.000 WaitOnWrites
+   0.831            10.635          [ 30.911]  +0.151 SavingMakefile
+   0.831            10.635          [ 43.229]  +0.040 UHTExecution.UpdateTimestamps()
+   0.831          [ 30.912] +12.318 UHTWait
+   0.831          [ 43.277]  +0.000 CppDependencyCache
+   0.831          [ 43.277]  +0.103 Preparing ActionGraph
+   0.831            43.277          [ 43.277]  +0.005 ActionGraph.CheckForConflicts
+   0.831            43.277          [ 43.283]  +0.011 ActionGraph.CheckPathLengths
+   0.831            43.277          [ 43.305]  +0.010 LinkActions
+   0.831            43.277            43.305          [ 43.315]  +0.000 DetectActionGraphCycles
+   0.831            43.277          [ 43.318]  +0.000 GatherPrerequisiteActions
+   0.831            43.277          [ 43.319]  +0.001 Reading action history
+   0.831            43.277          [ 43.322]  +0.000 CppDependencyCacheWait
+   0.831            43.277          [ 43.326]  +0.022 GatherOutdatedActions
+   0.831            43.277            43.326          [ 43.326]  +0.021 Cache individual outdated actions
+   0.831            43.277            43.326          [ 43.348]  +0.001 Cache outdated actions based on recursive prerequisites
+   0.831            43.277          [ 43.354]  +0.005 LinkActions
+   0.831            43.277            43.354          [ 43.355]  +0.000 DetectActionGraphCycles
+   0.831            43.277          [ 43.363]  +0.001 DeleteOutdatedProducedItems
+   0.831            43.277          [ 43.365]  +0.010 SaveActionHistory
+   0.831            43.277          [ 43.378]  +0.002 CreateDirectoriesForProducedItems
+   0.831          [ 43.395] +43.546 ActionGraph.ExecuteActions()
+   0.831            43.395          [ 43.491]  +1.425 GarbageCollect
+   0.831          [ 86.943]  +0.000 Deploying targets
+   0.831          [ 86.949]  +0.000 DisconnectCache
+   0.831          [ 86.957]  +0.002 SaveCasTable
+   0.831          [ 86.968]  +0.170 Saving caches
+   0.831          [ 87.139]  +0.001 FileMetadataPrefetch.Stop()
+   0.831          [ 87.141]  +0.006 TelemetryService.FlushEvents

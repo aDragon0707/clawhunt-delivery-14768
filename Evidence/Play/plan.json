@@ -1,0 +1,56 @@
+{
+  "gate": {
+    "sample": {
+      "time": "2026-12-30T10:54:02+08:00",
+      "MiB": 5673,
+      "C": 6328,
+      "D": 24833,
+      "heavy": []
+    },
+    "preflight": "Preflight-20261230-105401-077.json",
+    "blocked": []
+  },
+  "package": "package-20261230-104852-677422",
+  "sha": "3f04a5cb3fc9dcb4234a630eac118b824753d2ba33befe58d915362a1d579a31",
+  "args": [
+    "<WORKSPACE>\\outputs\\14768\\package-20261230-104852-677422\\Archive\\Windows\\FrostCircuit\\Binaries\\Win64\\FrostCircuit.exe",
+    "-unattended",
+    "-RenderOffscreen",
+    "-NoSplash",
+    "-NoP4",
+    "-NoSound",
+    "-windowed",
+    "-ResX=1920",
+    "-ResY=1080",
+    "-UseFixedTimeStep",
+    "-fps=60",
+    "-seconds=153",
+    "-Exec=<WORKSPACE>/outputs/14768/play-20261230-105402-139655/Binaries/0.txt",
+    "-UserDir=<WORKSPACE>\\outputs\\14768\\play-20261230-105402-139655\\User",
+    "-AbsLog=<WORKSPACE>\\outputs\\14768\\play-20261230-105402-139655\\Player.log",
+    "-graphicsadapter=0",
+    "-preferNvidia",
+    "-corelimit=4"
+  ],
+  "frameIntents": {
+    "34": "001-title",
+    "174": "002-accelerate",
+    "225": "003-drift",
+    "263": "004-rail",
+    "280": "005-brake",
+    "306": "006-paused",
+    "860": "007-loss-miss",
+    "3230": "008-loss-waiting",
+    "4942": "009-loss-result",
+    "5330": "010-win-ice",
+    "5619": "011-win-corner",
+    "6169": "012-win-chase",
+    "6296": "013-win-lap2",
+    "7379": "014-win-energy",
+    "7466": "015-win-lap3",
+    "8467": "016-win-finishApproach",
+    "8689": "017-win-result",
+    "8729": "018-restarted"
+  },
+  "method": "Packaged Windows Development EXE with UE Enhanced Input key commands and UE Shot. Offscreen RHI. Programmed inputs, not a manual play or performance benchmark."
+}

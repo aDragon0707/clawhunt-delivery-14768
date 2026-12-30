@@ -1,0 +1,54 @@
+Setting temp directory to '<WORKSPACE>\tmp\tmp\UnrealBuildTool\e05002d3'
+    Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+Unable to find valid SDK(s) for Android:
+  Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
+  Found AutoSdk Version, Required=r27c.
+        Registering build platform: Android - buildable: False
+    Registering build platform: UnrealBuildTool.IOSPlatformFactory
+Unable to find valid SDK(s) for IOS:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: IOS - buildable: False
+    Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+Unable to find valid SDK(s) for Linux:
+  Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
+  Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
+        Registering build platform: Linux - buildable: False
+        Registering build platform: LinuxArm64 - buildable: False
+    Registering build platform: UnrealBuildTool.MacPlatformFactory
+Unable to find valid SDK(s) for Mac:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: Mac - buildable: False
+    Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+Unable to find valid SDK(s) for TVOS:
+  Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+  Found AutoSdk Version, Required=26.1.1.
+        Registering build platform: TVOS - buildable: False
+    Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+Found Windows 10 SDK root at <LOCAL-PATH>
+Found Windows 10 SDK root at <LOCAL-PATH>
+Found Windows 10 SDK version 10.0.22621.0 at <LOCAL-PATH>
+Found Universal CRT version 10.0.22621.0 at <LOCAL-PATH>
+Win64 Installed SDK(s): MinVersion_Sdk=10.0.22621.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.26100.0, CurrentVersion_AutoSdk=
+        Registering build platform: Win64 - buildable: True
+    Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+        Registering build platform: VisionOS - buildable: False
+    Registering build platform: UnrealBuildTool.WasmPlatformFactory
+        Registering build platform: Wasm - buildable: False
+##PlatformValidate: Win64 VALID 10.0.26100.0
+WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+
+Result: Succeeded
+
+Timeline:
+[  0.792]  +0.876 UnrealBuildTool
+   0.792          [  0.797]  +0.832 Main
+   0.792             0.797          [  0.967]  +0.252 XmlConfig.ReadConfigFiles()
+   0.792             0.797             0.967          [  0.987]  +0.028 Find target files
+   0.792             0.797          [  1.248]  +0.078 AddTelemetry
+   0.792             0.797          [  1.345]  +0.001 SingleInstanceMutex.Acquire()
+   0.792             0.797          [  1.346]  +0.283 RegisterPlatforms
+   0.792             0.797             1.346          [  1.346]  +0.282 UEBuildPlatform.RegisterPlatforms()
+   0.792          [  1.649]  +0.004 FileMetadataPrefetch.Stop()
+   0.792          [  1.654]  +0.010 TelemetryService.FlushEvents

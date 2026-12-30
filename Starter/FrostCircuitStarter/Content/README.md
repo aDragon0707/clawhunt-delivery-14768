@@ -1,0 +1,1 @@
+Native Canvas scene on the engine Entry map. No binary assets required.

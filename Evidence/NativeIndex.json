@@ -1,0 +1,95 @@
+{
+  "source": [
+    "Reference/FrostCircuit/FrostCircuit.uproject",
+    "Starter/FrostCircuitStarter/FrostCircuitStarter.uproject"
+  ],
+  "sdk": {
+    "folder": "outputs/14768/sdk-20261230-104435-160178",
+    "receipt": "6978c6cf3ed426535137e4ac18549c1a4a93ff15154e16b63de2bbf71d21c60d",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 5882,
+      "stop": ""
+    }
+  },
+  "starter": {
+    "folder": "outputs/14768/starter-20261230-104439-036000",
+    "receipt": "685f36696c4b69ca89429575b05025073c32a1c31f422a3ffbcec4b0d0a4e3d0",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 4229,
+      "stop": ""
+    }
+  },
+  "reference": {
+    "folder": "outputs/14768/reference-20261230-104608-549537",
+    "receipt": "4a11e754bd6b6c65fb9d6ebbc5a992809adf56e6e1ba4a20ae5a94f9da19131b",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 3792,
+      "stop": ""
+    }
+  },
+  "tests": {
+    "folder": "outputs/14768/tests-20261230-104747-339143",
+    "receipt": "c5718ddc30599136e8ac9a5beb02949d7850d1065ff7d887eb8fa11777249703",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 2947,
+      "stop": ""
+    },
+    "cases": [
+      {
+        "fullTestPath": "Arcade.FrostCircuit.RulesReplay",
+        "state": "Success",
+        "errors": 0,
+        "warnings": 0
+      }
+    ],
+    "reportSHA256": "97e725f021f6cb7d0b0a48a3ef82924eefe295593aff68157e312163fc714bd6"
+  },
+  "package": {
+    "folder": "outputs/14768/package-20261230-104852-677422",
+    "receipt": "6a1580a8d0e35bfc1a6898a5e99ab0d57d073461be862bce0d82f5d3b27586bb",
+    "exit": {
+      "exitCode": 0,
+      "lowestMiB": 1491,
+      "stop": ""
+    },
+    "files": {
+      "Archive\\Windows\\FrostCircuit\\Binaries\\Win64\\FrostCircuit.exe": {
+        "bytes": 367304704,
+        "sha256": "3f04a5cb3fc9dcb4234a630eac118b824753d2ba33befe58d915362a1d579a31"
+      },
+      "Archive\\Windows\\FrostCircuit\\Content\\Paks\\FrostCircuit-Windows.pak": {
+        "bytes": 11041307,
+        "sha256": "1b9b3bb1897bf559950048151b5e8f88b7ee1c52823f1c3a1f2a44f0b4ed21e0"
+      },
+      "uebp_LogFolder\\Log.txt": {
+        "bytes": 202767,
+        "sha256": "a2a8a179cd97db49cc360922cdef35708e6b6c97d53e47d91a69db0ef7e77f17"
+      }
+    },
+    "packageEntry": [
+      "outputs/14768/package-20261230-104852-677422/Archive/Windows/FrostCircuit.exe"
+    ],
+    "bytes": 980243710
+  },
+  "packagedRuns": [
+    {
+      "folder": "outputs/14768/play-20261230-105402-139655",
+      "exit": {
+        "exitCode": 0,
+        "lowestMiB": 4135,
+        "stop": ""
+      },
+      "render": "UE D3D12 offscreen 1920x1080",
+      "input": "UE Exec + Defer with fixed 60 Hz steps, no OS key input",
+      "frames": 18,
+      "uniquePixelHashes": 18,
+      "receiptSHA": "0ca0421f346357f0f58b068edb9fe2cc3e65ca5b5a20d5284b517284b1955c7d",
+      "logSHA": "29ffde88970a83635b68b76e8cd3934895a5e89fa7713946249279c6199b6106"
+    }
+  ],
+  "reviewRecord": "outputs/14768/Review.md"
+}

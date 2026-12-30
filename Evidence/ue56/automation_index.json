@@ -1,0 +1,43 @@
+{
+  "devices": [
+    {
+      "deviceName": "LAPTOP-RFEJAGVK",
+      "instance": "FAA9EACF40327C3ED308CEB479EFF5F1",
+      "instanceName": "LAPTOP-RFEJAGVK-30344",
+      "platform": "WindowsEditor",
+      "oSVersion": "Windows 11 (26H2) [10.0.26300.10251] ",
+      "model": "Default",
+      "gPU": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "cPUModel": "12th Gen Intel(R) Core(TM) i9-12900H",
+      "rAMInGB": 16,
+      "renderMode": "SM6",
+      "rHI": "",
+      "appInstanceLog": ""
+    }
+  ],
+  "reportCreatedOn": "2026.12.30-11.22.18",
+  "succeeded": 1,
+  "succeededWithWarnings": 0,
+  "failed": 0,
+  "notRun": 0,
+  "inProcess": 0,
+  "totalDuration": 0.02417079731822014,
+  "comparisonExported": false,
+  "comparisonExportDirectory": "",
+  "tests": [
+    {
+      "testDisplayName": "RulesReplay",
+      "fullTestPath": "Arcade.FrostCircuit.RulesReplay",
+      "state": "Success",
+      "deviceInstance": [
+        "FAA9EACF40327C3ED308CEB479EFF5F1"
+      ],
+      "duration": 0.02417079731822014,
+      "dateTime": "2026.12.30-11.22.18",
+      "entries": [],
+      "warnings": 0,
+      "errors": 0,
+      "artifacts": []
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "engine": "Unreal Engine 5.6",
+  "starter_editor_build_rc": 0,
+  "reference_editor_build_rc": 0,
+  "automation_test": "Arcade.FrostCircuit.RulesReplay",
+  "automation_rc": 0,
+  "automation_succeeded": 1,
+  "automation_failed": 0,
+  "cpp_standalone_checks": "21/21"
+}

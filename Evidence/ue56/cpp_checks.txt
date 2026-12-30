@@ -1,0 +1,23 @@
+PASS grip damps skid
+PASS grip drain
+PASS boost cost
+PASS thermal trip
+PASS cold speed cap
+PASS wall
+PASS wall cooldown
+PASS severe OOB triggers line reset
+PASS wrong-way standstill flagged
+PASS reverse distance regression clamped
+PASS shortcut skip rejected and reset
+PASS optional cell collected
+PASS optional cell missable with penalty
+PASS mandatory checkpoint out-of-corridor resets before gate
+PASS rival contact
+PASS rival first
+PASS time
+PASS 20 cells fail
+PASS 21 cells + 6 checkpoints + 3 valid laps win
+sector=24 cp=6/6 laps=3/3 cells=24/24 perfect=24 ticks=3597 penalty=0 best=1155
+PASS full race win
+PASS new run
+21 checks / 0 failed
